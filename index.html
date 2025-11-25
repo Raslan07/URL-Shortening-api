@@ -1,85 +1,194 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
-
-  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Frontend Mentor | Shortly URL shortening API Challenge</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet">
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
+  <!-- Font Awesome for backup icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
 </head>
+
 <body>
 
-  Features
-  Pricing
-  Resources
+  <!-- Navigation -->
+  <nav class="container navbar">
+    <a href="#" class="logo">
+      <img src="./images/logo.svg" alt="Shortly"
+        onerror="this.onerror=null; this.src='https://placehold.co/120x33?text=Shortly';">
+    </a>
 
-  Login
-  Sign Up
+    <!-- Hamburger Menu -->
+    <div class="menu-toggle" id="menu-toggle">
+      <div class="hamburger-line"></div>
+      <div class="hamburger-line"></div>
+      <div class="hamburger-line"></div>
+    </div>
 
-  More than just shorter links
+    <!-- Nav Links -->
+    <div class="nav-menu" id="nav-menu">
+      <div class="nav-links">
+        <a href="#">Features</a>
+        <a href="#">Pricing</a>
+        <a href="#">Resources</a>
+      </div>
 
-  Build your brand’s recognition and get detailed insights 
-  on how your links are performing.
+      <div class="nav-divider"></div>
 
-  Get Started
-  
-  Shorten a link here...
+      <div class="nav-auth">
+        <a href="#" class="btn-login">Login</a>
+        <a href="#" class="btn btn-signup btn-round">Sign Up</a>
+      </div>
+    </div>
+  </nav>
 
-  Shorten It!
+  <!-- Hero Section -->
+  <header class="container hero">
+    <div class="hero-text">
+      <h1>More than just shorter links</h1>
+      <p>Build your brand’s recognition and get detailed insights on how your links are performing.</p>
+      <a href="#shortener" class="btn btn-large btn-round">Get Started</a>
+    </div>
 
-  Advanced Statistics
+    <div class="hero-img-container">
+      <img src="./images/illustration-working.svg" alt="Working Illustration"
+        onerror="this.onerror=null; this.src='https://placehold.co/600x400/2ACFCF/FFFFFF?text=Working+Illustration';">
+    </div>
+  </header>
 
-  Track how your links are performing across the web with our 
-  advanced statistics dashboard.
+  <!-- Main Application Area -->
+  <main class="shortener-wrapper">
 
-  Brand Recognition
+    <div class="container">
+      <!-- Shortener Form -->
+      <div class="shortener-form-container" id="shortener">
+        <form class="shortener-form" id="form">
+          <div class="input-group" id="input-group">
+            <input type="text" id="url-input" placeholder="Shorten a link here..." aria-label="URL Input">
+            <span class="error-msg" id="error-msg">Please add a link</span>
+          </div>
+          <button type="submit" class="btn btn-shorten btn-square">Shorten It!</button>
+        </form>
+      </div>
 
-  Boost your brand recognition with each click. Generic links don’t 
-  mean a thing. Branded links help instil confidence in your content.
+      <!-- Links Result List -->
+      <div class="links-container" id="links-container">
+        <!-- Links will be injected here by JS -->
+      </div>
 
-  Detailed Records
+      <!-- Statistics Section -->
+      <section class="statistics">
+        <div class="stats-header">
+          <h2>Advanced Statistics</h2>
+          <p>Track how your links are performing across the web with our advanced statistics dashboard.</p>
+        </div>
 
-  Gain insights into who is clicking your links. Knowing when and where 
-  people engage with your content helps inform better decisions.
+        <div class="stats-grid">
+          <div class="line-through"></div>
 
-  Fully Customizable
+          <!-- Card 1 -->
+          <div class="card">
+            <div class="icon-container">
+              <!-- Using FontAwesome as backup if SVG fails or for simplicity -->
+              <img src="./images/icon-brand-recognition.svg" alt=""
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+              <i class="fa-solid fa-chart-line" style="display:none;"></i>
+            </div>
+            <h3>Brand Recognition</h3>
+            <p>Boost your brand recognition with each click. Generic links don’t mean a thing. Branded links help instil
+              confidence in your content.</p>
+          </div>
 
-  Improve brand awareness and content discoverability through customizable 
-  links, supercharging audience engagement.
+          <!-- Card 2 -->
+          <div class="card">
+            <div class="icon-container">
+              <img src="./images/icon-detailed-records.svg" alt=""
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+              <i class="fa-solid fa-gauge-high" style="display:none;"></i>
+            </div>
+            <h3>Detailed Records</h3>
+            <p>Gain insights into who is clicking your links. Knowing when and where people engage with your content
+              helps inform better decisions.</p>
+          </div>
 
-  Boost your links today
+          <!-- Card 3 -->
+          <div class="card">
+            <div class="icon-container">
+              <img src="./images/icon-fully-customizable.svg" alt=""
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+              <i class="fa-solid fa-pen-nib" style="display:none;"></i>
+            </div>
+            <h3>Fully Customizable</h3>
+            <p>Improve brand awareness and content discoverability through customizable links, supercharging audience
+              engagement.</p>
+          </div>
 
-  Get Started
+        </div>
+      </section>
+    </div>
+  </main>
 
-  Features
+  <!-- Boost CTA -->
+  <section class="boost">
+    <h2>Boost your links today</h2>
+    <br>
+    <a href="#shortener" class="btn btn-large btn-round">Get Started</a>
+  </section>
 
-  Link Shortening
-  Branded Links
-  Analytics
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-logo">
+        <a href="#">
+          <img src="./images/logo.svg" alt="Shortly"
+            onerror="this.onerror=null; this.src='https://placehold.co/120x33/232127/FFF?text=Shortly';">
+        </a>
+      </div>
 
-  Resources
+      <div class="footer-col">
+        <h4>Features</h4>
+        <ul>
+          <li><a href="#">Link Shortening</a></li>
+          <li><a href="#">Branded Links</a></li>
+          <li><a href="#">Analytics</a></li>
+        </ul>
+      </div>
 
-  Blog
-  Developers
-  Support
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Developers</a></li>
+          <li><a href="#">Support</a></li>
+        </ul>
+      </div>
 
-  Company
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Our Team</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
 
-  About
-  Our Team
-  Careers
-  Contact
-  
-  <div class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </div>
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-square-facebook"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
 </body>
+
 </html>
